@@ -29,3 +29,12 @@ Make sure you have [Node.js](https://nodejs.org/) installed on your computer.
    ```bash
    git clone [https://github.com/your-username/your-calculator-repo.git](https://github.com/your-username/your-calculator-repo.git)
    cd your-calculator-repo
+
+---
+
+## ☕ Support Developer
+
+If you find this project helpful, consider supporting the developer:
+
+- **Saweria:** https://saweria.co/fiqtor
+- **Buy Me a Coffee:** https://buymeacoffee.com/fiqtor
